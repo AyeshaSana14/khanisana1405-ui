@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Sana 👋
+# Hey, I'm Ayesha Sana 👋
 
 ### WordPress & Shopify Web Developer
 
