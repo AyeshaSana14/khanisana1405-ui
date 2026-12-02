@@ -53,13 +53,13 @@ I build responsive websites and e-commerce experiences with a focus on clean lay
 | [GadgetInnovative](https://gadgetinnovative.com/) | Technology-focused website for gadget news, reviews, and updates. | WordPress |
 | SolidPoint | Corporate website structure for industrial and safety equipment. | WordPress |
 | Global Trade Partners | B2B procurement, sourcing, and supply-chain website. | WordPress |
-| AURELIA Watch Concept | Personal luxury-watch landing-page concept exploring cinematic visuals and scroll-based storytelling. | HTML, CSS & JavaScript |
+| Vortextime Watch Concept | Personal luxury-watch landing-page concept exploring cinematic visuals and scroll-based storytelling. | HTML, CSS & JavaScript |
 
 *Some projects are described at a high level to respect client confidentiality.*
 
 ## 🌱 Currently Learning
 
-- JavaScript and stronger front-end fundamentals
+- Developement and stronger front-end fundamentals
 - Shopify Liquid and theme development
 - Git and GitHub workflows
 - Building polished, accessible user interfaces
