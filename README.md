@@ -6,7 +6,7 @@
 
 I build responsive websites and e-commerce experiences with a focus on clean layouts, usability, and thoughtful customization.
 
-[![GitHub](https://img.shields.io/badge/GitHub-khanisana1405--ui-181717?style=for-the-badge&logo=github)](https://github.com/khanisana1405-ui)
+[![GitHub](https://img.shields.io/badge/GitHub-AyeshaSana14-181717?style=for-the-badge&logo=github)](https://github.com/AyeshaSana14)
 [![WordPress](https://img.shields.io/badge/WordPress-Developer-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
 [![Shopify](https://img.shields.io/badge/Shopify-Storefronts-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)](https://www.shopify.com/)
 
@@ -59,7 +59,7 @@ I build responsive websites and e-commerce experiences with a focus on clean lay
 
 ## 🌱 Currently Learning
 
-- Developement and stronger front-end fundamentals
+- JavaScript and stronger front-end fundamentals
 - Shopify Liquid and theme development
 - Git and GitHub workflows
 - Building polished, accessible user interfaces
@@ -68,16 +68,16 @@ I build responsive websites and e-commerce experiences with a focus on clean lay
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=khanisana1405-ui&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Sana's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khanisana1405-ui&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AyeshaSana14&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Ayesha Sana's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyeshaSana14&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=khanisana1405-ui&hide_border=true&theme=transparent)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=AyeshaSana14&hide_border=true&theme=transparent)](https://git.io/streak-stats)
 
 </div>
 
 ## 🤝 Let's Connect
 
-- GitHub: [@khanisana1405-ui](https://github.com/khanisana1405-ui)
+- GitHub: [@AyeshaSana14](https://github.com/AyeshaSana14)
 - Portfolio: Coming soon
 
 ---
